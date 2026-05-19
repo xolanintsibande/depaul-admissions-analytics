@@ -1,5 +1,6 @@
 # International Student Admissions Analysis
-### Cleaned and analysed 5,000 international student applications to uncover barriers blocking 35% of admissions. Built an interactive Looker Studio dashboard enabling the recruitment team to filter by country, term, and counselor in seconds.
+
+Cleaned and analysed 5,000 international student applications to uncover barriers blocking 35% of admissions. Built an interactive Looker Studio dashboard enabling the recruitment team to filter by country, term, and counselor in seconds.
 
 ---
 
