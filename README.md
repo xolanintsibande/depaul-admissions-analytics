@@ -78,8 +78,6 @@ international-student-admissions-analysis/
 ├── dashboard/
 │   └── looker_studio_link.txt      # Live dashboard URL
 │
-├── figures/                        # Charts exported from notebooks
-│
 └── README.md
 ```
 
@@ -208,34 +206,3 @@ Country-level geographic analysis is unaffected (only 0.2% null on Country).
 The `College` and `First Choice College` fields differ in nearly every row. Their exact meaning requires clarification from the source system before either field enters analysis.
 
 ---
-
-## How to Run
-
-**Requirements**
-```
-pandas
-matplotlib
-numpy
-jupyter
-```
-
-Install with:
-```bash
-pip install pandas matplotlib numpy jupyter
-```
-
-**Run the notebooks in order:**
-```bash
-jupyter notebook notebooks/01_week1_eda.ipynb
-jupyter notebook notebooks/02_week2_cleaning.ipynb
-jupyter notebook notebooks/03_week3_analysis.ipynb
-```
-
-The raw data file is not included in this repository. To reproduce results, provide a CSV or Excel export with equivalent field structure. See `data/raw/README.md` for the expected schema.
-
-The Looker Studio dashboard requires a Google account. The live link is in `dashboard/looker_studio_link.txt`.
-
----
-
-Dataset covers 2023–2025 intake cycles. All identifying information removed.*
-- - 
