@@ -105,7 +105,7 @@ international-student-admissions-analysis/
 - Structural errors: misspelled headers, misaligned rows, multi-row address entries
 
 <p align="center">
-  <img src="visuals/01_Data_Quality_Overview.jpg" alt="Description of image" width="1000">
+  <img src="visuals/04_Duplicate_Distribution_Histogram.jpg" alt="Description of image" width="1000">
 </p>
   
 
