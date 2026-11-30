@@ -137,6 +137,11 @@ Seven cleaning steps applied in sequence, followed by a full data type audit (ni
 - Conversion rate calculated as admitted records divided by total records, per country
 - Five findings translated into four concrete, data-backed recommendations
 
+
+<p align="center">
+  <img src="visuals/01_Data_Quality_Overview.jpg" alt="Description of image" width="1000">
+</p>
+
 ---
 
 ## Key Findings
