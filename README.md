@@ -138,7 +138,7 @@ Seven cleaning steps applied in sequence, followed by a full data type audit (ni
 - Five findings translated into four concrete, data-backed recommendations
 
   
-[![Dashboard Preview](visuals/09_dashboard-preview.png)]([YOUR_COPIED_LINK](https://datastudio.google.com/reporting/0aacee4b-50dc-46c2-a33f-03c8ba786ac3)
+[![Dashboard Preview](visuals/09_dashboard-preview.png)]([YOUR_COPIED_LINK](https://datastudio.google.com/reporting/0aacee4b-50dc-46c2-a33f-03c8ba786ac3)]
 
 
 
