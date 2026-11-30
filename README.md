@@ -54,6 +54,11 @@ All institution names, applicant names, contact details, and reference numbers h
 
 **Source:** Internal CRM export from a higher education institution (anonymised for public release).
 
+<p align="center">
+  <img src="images/logo.png" alt="Description of image" width="400">
+</p>
+
+
 ---
 
 ## Repository Structure
