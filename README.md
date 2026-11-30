@@ -137,7 +137,7 @@ Seven cleaning steps applied in sequence, followed by a full data type audit (ni
 - Conversion rate calculated as admitted records divided by total records, per country
 - Five findings translated into four concrete, data-backed recommendations
 
-[View Interactive Looker Studio Dashboard](YOUR_COPIED_LINK)
+[View Interactive Looker Studio Dashboard]([YOUR_COPIED_LINK](https://datastudio.google.com/reporting/0aacee4b-50dc-46c2-a33f-03c8ba786ac3))
 
 
 ---
