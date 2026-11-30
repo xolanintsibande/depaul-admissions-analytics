@@ -124,6 +124,12 @@ Seven cleaning steps applied in sequence, followed by a full data type audit (ni
 
 **Result:** 5,000 unique records, 44 usable columns, zero structural errors.
 
+
+<p align="center">
+  <img src="visuals/01_Data_Quality_Overview.jpg" alt="Description of image" width="1000">
+</p>
+
+
 ### Week 3 — Dashboard and Insight Report
 - Built a single-page interactive dashboard in Looker Studio
 - Four filter controls: Term, Country, Application Source, Counselor
