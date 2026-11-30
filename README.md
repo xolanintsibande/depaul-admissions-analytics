@@ -126,7 +126,7 @@ Seven cleaning steps applied in sequence, followed by a full data type audit (ni
 
 
 <p align="center">
-  <img src="visuals/Duplicate Removal .jpg" alt="Description of image" width="1000">
+  <img src="visuals/08_Duplicate Removal .jpg" alt="Description of image" width="1000">
 </p>
 
 
