@@ -104,6 +104,11 @@ international-student-admissions-analysis/
 - Combined fields requiring splitting (program name and intake term bundled in one column)
 - Structural errors: misspelled headers, misaligned rows, multi-row address entries
 
+<p align="center">
+  <img src="visuals/01_Data_Quality_Overview.jpg" alt="Description of image" width="1000">
+</p>
+  
+
 ### Week 2 — Data Cleaning
 Seven cleaning steps applied in sequence, followed by a full data type audit (nine corrections):
 
