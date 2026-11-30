@@ -137,10 +137,7 @@ Seven cleaning steps applied in sequence, followed by a full data type audit (ni
 - Conversion rate calculated as admitted records divided by total records, per country
 - Five findings translated into four concrete, data-backed recommendations
 
-
-<p align="center">
-  <img src="dashboard/DePaul_University_International_Student_Admissions_Dashboard.pdf" alt="Description of image" width="1000">
-</p>
+[View the PDF](./your-file.pdf)
 
 ---
 
